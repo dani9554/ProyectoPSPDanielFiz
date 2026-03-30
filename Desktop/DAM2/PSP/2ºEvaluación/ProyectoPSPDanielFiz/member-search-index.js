@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"ejercicio","c":"ChatClient","l":"ChatClient()","u":"%3Cinit%3E()"},{"p":"ejercicio","c":"ChatServer","l":"ChatServer()","u":"%3Cinit%3E()"},{"p":"ejercicio","c":"ChatClient","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"ejercicio","c":"ChatServer","l":"main(String[])","u":"main(java.lang.String[])"}];updateSearchResults();

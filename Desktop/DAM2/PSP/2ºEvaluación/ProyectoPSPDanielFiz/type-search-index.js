@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ejercicio","l":"ChatClient"},{"p":"ejercicio","l":"ChatServer"}];updateSearchResults();
